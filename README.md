@@ -64,3 +64,5 @@ ReactJS-Mastery-2026/
 ├── Interview Preparation
 ├── Mini Projects
 └── Real-World Production Projects
+```
+
